@@ -12,7 +12,7 @@ TypeScript, Dart, Kotlin, Swift
 
 ### Technologies
 - **Backend:** Nest.js
-- **Frontend:** React
+- **Frontend:** React (Next.js)
 - **Mobile:** Flutter, React Native, Swift/iOS, Kotlin/Android
 - **Databases:** PostgreSQL
 
